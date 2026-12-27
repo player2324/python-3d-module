@@ -64,7 +64,7 @@ Config loadConfig(const std::string& path = "voice.conf") {
         std::ofstream(path) << "# Комната для автообмена IP:Port (оставьте пустым для ручного ввода)\nroom = \n\n"
             << "# Сетевые настройки\nlocal_port = 50000\nbitrate = 32000\njitter_target = 2\n\n"
             << "# Прямой адрес собеседника (если не используется room)\npeer_ip = \npeer_port = \n\n"
-            << "# STUN (0/1)\nstun_enable = 1\nstun_host = google.com\nstun_port = 19302\n\n"
+            << "# STUN (0/1)\nstun_enable = 1\nstun_host = stun.cloudflare.com\nstun_port = 3478\n\n"
             << "# Звук и SpeexDSP\ndenoise = 1\nnoise_suppress = -25\nagc = 1\nstart_muted = 0\nstart_deafened = 0\n\n"
             << "# Шифрование (используется и для защиты IP в комнате, и для голоса)\nencrypt = 0\nsecret_key = change_me_secret\n";
         return cfg;
