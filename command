@@ -1,1 +1,2 @@
 powershell -NoProfile -Command "$u = New-Object System.Net.Sockets.UdpClient(10333); $ep = New-Object System.Net.IPEndPoint([System.Net.IPAddress]::Any, 0); Write-Host 'Жду UDP на 10333...'; while($true){ $d = $u.Receive([ref]$ep); Write-Host ([Text.Encoding]::UTF8.GetString($d)) }"
+powershell -NoProfile -Command "$c = New-Object System.Net.Sockets.TcpClient('127.0.0.1', 25565); $s = $c.GetStream(); $b = [Text.Encoding]::UTF8.GetBytes('TCP rabotaet!'); $s.Write($b, 0, $b.Length); $c.Close()"
