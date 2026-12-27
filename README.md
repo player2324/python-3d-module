@@ -41,12 +41,12 @@ pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-portaudio mingw-w64-x86_64-opus 
 
 #### Linux / macOS
 ```bash
-g++ -std=c++17 -O2 main.cpp -o p2pvoice -lportaudio -lopus -lspeexdsp -lpthread
+g++ -std=c++17 -O2 voice.cpp -o voice -lportaudio -lopus -lspeexdsp -lpthread
 ```
 
 #### Windows (MinGW)
 ```bash
-g++ -std=c++17 -O2 main.cpp -o p2pvoice.exe -lportaudio -lopus -lspeexdsp -lws2_32
+g++ -std=c++17 -O2 voice.cpp -o voice.exe -lportaudio -lopus -lspeexdsp -lws2_32
 ```
 
 ---
