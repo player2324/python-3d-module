@@ -121,5 +121,5 @@ start_deafened = 0
 # Шифрование (должно быть одинаковым у обоих собеседников)
 encrypt = 0
 secret_key = change_me_secret
-```
+
 
