@@ -46,7 +46,7 @@ g++ -std=c++17 -O2 voice.cpp -o voice -lportaudio -lopus -lspeexdsp -lpthread
 
 #### Windows (MinGW)
 ```bash
-g++ -std=c++17 -O2 voice.cpp -o voice.exe -lportaudio -lopus -lspeexdsp -lws2_32
+x86_64-w64-mingw32-g++ -std=c++17 -O2 -static voice_new.cpp -o voice.exe -lportaudio -lopus -lspeexdsp -lws2_32 -lwinmm -lole32 -luuid -lsetupapi
 ```
 
 ---
