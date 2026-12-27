@@ -48,7 +48,7 @@ static std::atomic<bool> g_sigint{false};
 static void sigHandler(int) { g_sigint.store(true, std::memory_order_relaxed); }
 
 struct Config {
-    int local_port = 8000, bitrate = 32000, jitter_target = 2, peer_port = 0, stun_port = 3478, noise_suppress = -25;
+    int local_port = 50000, bitrate = 32000, jitter_target = 2, peer_port = 0, stun_port = 3478, noise_suppress = -25;
     std::string room, peer_ip, stun_host = "stun.cloudflare.com", secret_key = "change_me_secret";
     bool stun_enable = true, denoise = true, agc = true, start_muted = false, start_deafened = false, encrypt = false;
 };
